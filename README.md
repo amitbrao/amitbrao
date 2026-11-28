@@ -8,7 +8,7 @@ I'm a high school student interested in **bioinformatics, biochemistry, and biom
 
 ## 🧬 Projects
 
-### [DNA Sequence Analyzer](https://github.com/amitsjc/dna-sequence-analyzer)
+### [DNA Sequence Analyzer](https://github.com/amitbrao/dna-sequence-analyzer)
 A Python CLI toolkit for analyzing DNA sequences from FASTA files.
 - FASTA parser with multi-sequence support
 - GC content calculator with sliding-window visualization and GC skew
@@ -17,7 +17,7 @@ A Python CLI toolkit for analyzing DNA sequences from FASTA files.
 - Validated on human and mouse BRCA1 gene fragments — detected a T→C transition at position 44 (99.51% identity)
 - **48 automated tests** · Python · Biopython
 
-### [CRISPR Guide RNA Designer](https://github.com/amitsjc/crispr-guide-designer)
+### [CRISPR Guide RNA Designer](https://github.com/amitbrao/crispr-guide-designer)
 A Python CLI tool for designing and scoring CRISPR-Cas9 guide RNAs.
 - SpCas9 PAM site detection (NGG) on both DNA strands
 - gRNA filtering by GC content (40–70%), homopolymer runs, and poly-T stretches
