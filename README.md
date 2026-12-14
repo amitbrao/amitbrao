@@ -2,11 +2,32 @@
 
 **Student · Builder · Athlete** — Leigh High School, San Jose · Class of 2028
 
-I'm a high school student interested in **bioinformatics, biochemistry, and biomedical engineering** — building tools at the intersection of biology and computation. Outside of code, I compete in water polo year-round and co-run a small streetwear brand.
+I'm a high school student interested in **data science, bioinformatics, and biomedical engineering** — using Python to find the story in data, from city crash records to cancer genomes. Outside of code, I compete in water polo year-round and co-run a small streetwear brand.
 
 ---
 
-## 🧬 Projects
+## 📊 Data Science Projects
+
+### [San Jose Traffic Safety](https://github.com/amitbrao/san-jose-traffic-safety)
+Who is killed or seriously injured in San Jose traffic crashes, and when and where it happens.
+- Downloaded **56,555 crashes (2015–2025)** from the City of San Jose open data API, paging 2,000 records at a time
+- Pedestrians and motorcyclists are **7% of crashes but 39%** of those where someone is killed or seriously injured
+- The city's 31 Vision Zero safety corridors (~150 miles of road) account for **57% of fatal crashes**
+- Logistic regression (statsmodels) ranks the risk factors with 95% confidence intervals; ROC AUC 0.79 on held-out crashes
+- Maps, heatmaps and charts, plus an honest list of limitations
+- **20 automated tests** · Python · pandas · statsmodels · matplotlib
+
+### [Cancer Type Classifier](https://github.com/amitbrao/cancer-type-classifier)
+Predicts which of five cancers a tumor is from its gene activity.
+- **801 TCGA tumors × 20,531 genes** (breast, colon, kidney, lung, prostate)
+- Compared four models with 5-fold stratified cross-validation, using pipelines so no information leaks from test data
+- Best model scored **161 of 161** held-out tumors correctly; a sparse model reached 98.8% using only **32 genes**
+- Includes a demo of how data leakage inflates scores
+- **12 automated tests** · Python · scikit-learn · pandas
+
+---
+
+## 🧬 Bioinformatics Projects
 
 ### [DNA Sequence Analyzer](https://github.com/amitbrao/dna-sequence-analyzer)
 A Python CLI toolkit for analyzing DNA sequences from FASTA files.
@@ -40,7 +61,7 @@ A Python CLI tool for designing and scoring CRISPR-Cas9 guide RNAs.
 
 ## 🛠 Skills
 
-**Technical:** Python · JavaScript · Bioinformatics · Biochemistry · Molecular Biology · Robotics & Circuitry
+**Technical:** Python · pandas · scikit-learn · statsmodels · Machine Learning · Data Visualization · JavaScript · Bioinformatics · Biochemistry · Molecular Biology · Robotics & Circuitry
 
 **Other:** Entrepreneurship · Brand Design · Team Leadership · Strategic Thinking
 
