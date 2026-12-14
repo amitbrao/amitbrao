@@ -8,6 +8,15 @@ I'm a high school student interested in **data science, bioinformatics, and biom
 
 ## 📊 Data Science Projects
 
+### [Wildfire Smoke in Santa Clara County](https://github.com/amitbrao/bay-area-wildfire-smoke)
+How wildfire smoke changed Santa Clara County's air quality over 15 years.
+- Combined **EPA daily PM2.5 data (2010–2024, 21 Bay Area monitors)** with NOAA satellite smoke maps to label smoke days
+- Smoke days rose from **3.3 a year (2010–2016) to 23.5 a year (2017–2024)**
+- Smoke days were **31 of the 37 days** over EPA's daily PM2.5 limit
+- Underlying air got 11% cleaner, but smoke cancelled the gain; in 2018 and 2020 smoke alone pushed the county over the annual standard
+- Interactive **Streamlit dashboard** with timelines, seasonal patterns and a monitor map
+- **28 automated tests** · Python · pandas · Shapely · Plotly · Streamlit
+
 ### [San Jose Traffic Safety](https://github.com/amitbrao/san-jose-traffic-safety)
 Who is killed or seriously injured in San Jose traffic crashes, and when and where it happens.
 - Downloaded **56,555 crashes (2015–2025)** from the City of San Jose open data API, paging 2,000 records at a time
@@ -61,7 +70,7 @@ A Python CLI tool for designing and scoring CRISPR-Cas9 guide RNAs.
 
 ## 🛠 Skills
 
-**Technical:** Python · pandas · scikit-learn · statsmodels · Machine Learning · Data Visualization · JavaScript · Bioinformatics · Biochemistry · Molecular Biology · Robotics & Circuitry
+**Technical:** Python · pandas · scikit-learn · statsmodels · Streamlit · Plotly · Geospatial Analysis · Machine Learning · Data Visualization · JavaScript · Bioinformatics · Biochemistry · Molecular Biology · Robotics & Circuitry
 
 **Other:** Entrepreneurship · Brand Design · Team Leadership · Strategic Thinking
 
