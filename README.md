@@ -8,6 +8,16 @@ I'm a high school student interested in **data science, bioinformatics, and biom
 
 ## 📊 Data Science Projects
 
+### [License-Plate Cameras in Santa Clara County](https://github.com/amitbrao/santa-clara-alpr-cameras)
+Where the county's automated license-plate cameras are, who lives near them, and how police report using the data.
+**[▶ Live dashboard](https://santa-clara-alpr.streamlit.app/)**
+- Matched **1,303 OpenStreetMap ALPR cameras** (90% Flock Safety) to **Census block groups** for income and race/ethnicity
+- **68% of residents** in the lowest-income fifth of neighborhoods live within 500 m of a camera, vs **36%** in the highest (San Jose: 77% vs 33%)
+- The gap stays at **~25 points** after adjusting for density, street length, highway access and city (bootstrap 95% intervals)
+- Police transparency portals: **8.4 million vehicles** logged in 30 days; sharing lists of up to **352 agencies**, all in California
+- Interactive **Streamlit dashboard** with a camera map, neighborhood charts and police-use data
+- **24 automated tests** · Python · pandas · Shapely · Plotly · Streamlit
+
 ### [Wildfire Smoke in Santa Clara County](https://github.com/amitbrao/bay-area-wildfire-smoke)
 How wildfire smoke changed Santa Clara County's air quality over 15 years.
 **[▶ Live dashboard](https://santa-clara-smoke.streamlit.app/)**
