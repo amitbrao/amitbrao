@@ -10,6 +10,7 @@ I'm a high school student interested in **data science, bioinformatics, and biom
 
 ### [Wildfire Smoke in Santa Clara County](https://github.com/amitbrao/bay-area-wildfire-smoke)
 How wildfire smoke changed Santa Clara County's air quality over 15 years.
+**[▶ Live dashboard](https://santa-clara-smoke.streamlit.app/)**
 - Combined **EPA daily PM2.5 data (2010–2024, 21 Bay Area monitors)** with NOAA satellite smoke maps to label smoke days
 - Smoke days rose from **3.3 a year (2010–2016) to 23.5 a year (2017–2024)**
 - Smoke days were **31 of the 37 days** over EPA's daily PM2.5 limit
